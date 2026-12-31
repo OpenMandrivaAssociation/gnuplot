@@ -31,7 +31,7 @@ BuildRequires:	make
 BuildRequires:	texinfo
 BuildRequires:	texlive-epstopdf
 BuildRequires:	texlive-latex-bin
-BuildRequires:	tetex-latex
+BuildRequires:	texlive-latex
 BuildRequires:	giflib-devel
 BuildRequires:	cmake(ECM)
 BuildRequires:	cmake(Qt6Core)
